@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Özür Dilerim ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 450px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #e63946;
+        }
+
+        p {
+            font-size: 18px;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .heart {
+            font-size: 40px;
+            animation: beat 1s infinite;
+            margin: 20px 0;
+        }
+
+        button {
+            margin: 10px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .yes {
+            background: #e63946;
+            color: white;
+        }
+
+        .no {
+            background: #adb5bd;
+            color: white;
+        }
+
+        .result {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #e63946;
+        }
+
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Özür Dilerim ❤️</h1>
+
+    <p>
+        Seni kırdım ve bunun farkındayım AŞKIM.<br>
+        Gerçekten çok özür dilerim AŞKIM.
+    </p>
+
+    <div class="heart">💗</div>
+
+    <p>Affeder misin?</p>
+
+    <button class="yes" onclick="yesClick()">Evet</button>
+    <button class="no" onclick="noClick()">Hayır</button>
+
+    <div id="message" class="result"></div>
+    <div id="counter" class="result"></div>
+</div>
+
+<script>
+    let hayirSayisi = 0;
+
+    function yesClick() {
+        document.getElementById("message").innerText =
+            "💖 Yaşasın! Seni çok seviyorum BUSUSUMM💖";
+        document.getElementById("counter").innerText = "";
+    }
+
+    function noClick() {
+        hayirSayisi++;
+        document.getElementById("message").innerText =
+            "Vazgeçmiyorum… Çünkü sen değerlisin.";
+        document.getElementById("counter").innerText =
+            "Hayır tuşuna basılma sayısı: " + hayirSayisi;
+    }
+</script>
+
+</body>
+</html>
